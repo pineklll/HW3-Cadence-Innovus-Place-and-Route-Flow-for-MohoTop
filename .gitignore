@@ -16,3 +16,10 @@ qrc_*.log
 rc_model.bin
 clock.spec
 EE291F_HW3_*.zip
+innovus.log*
+.cadence/
+extLogDir/
+voltus*
+*.geom.rpt*
+*.conn.rpt*
+/report/
